@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1506-find-root-of-n-ary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1506-find-root-of-n-ary-tree) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/sks-saurav/leetcode-submission/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [1660-correct-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1660-correct-a-binary-tree) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/sks-saurav/leetcode-submission/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2013-detect-squares](https://github.com/sks-saurav/leetcode-submission/tree/master/2013-detect-squares) |
 | [2031-count-subarrays-with-more-ones-than-zeros](https://github.com/sks-saurav/leetcode-submission/tree/master/2031-count-subarrays-with-more-ones-than-zeros) |
@@ -632,6 +633,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1660-correct-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1660-correct-a-binary-tree) |
 | [1666-change-the-root-of-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1666-change-the-root-of-a-binary-tree) |
 | [1724-checking-existence-of-edge-length-limited-paths-ii](https://github.com/sks-saurav/leetcode-submission/tree/master/1724-checking-existence-of-edge-length-limited-paths-ii) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1858-longest-word-with-all-prefixes](https://github.com/sks-saurav/leetcode-submission/tree/master/1858-longest-word-with-all-prefixes) |
 | [2277-closest-node-to-path-in-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/2277-closest-node-to-path-in-tree) |
 | [2313-minimum-flips-in-binary-tree-to-get-result](https://github.com/sks-saurav/leetcode-submission/tree/master/2313-minimum-flips-in-binary-tree-to-get-result) |
@@ -681,6 +683,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/sks-saurav/leetcode-submission/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/sks-saurav/leetcode-submission/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1660-correct-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1660-correct-a-binary-tree) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/sks-saurav/leetcode-submission/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2277-closest-node-to-path-in-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/2277-closest-node-to-path-in-tree) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/sks-saurav/leetcode-submission/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
@@ -763,6 +766,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/sks-saurav/leetcode-submission/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [1660-correct-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1660-correct-a-binary-tree) |
 | [1666-change-the-root-of-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1666-change-the-root-of-a-binary-tree) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1740-find-distance-in-a-binary-tree) |
 | [2277-closest-node-to-path-in-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/2277-closest-node-to-path-in-tree) |
 | [2313-minimum-flips-in-binary-tree-to-get-result](https://github.com/sks-saurav/leetcode-submission/tree/master/2313-minimum-flips-in-binary-tree-to-get-result) |
 | [2689-extract-kth-character-from-the-rope-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/2689-extract-kth-character-from-the-rope-tree) |
@@ -837,6 +841,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/sks-saurav/leetcode-submission/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [1660-correct-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1660-correct-a-binary-tree) |
 | [1666-change-the-root-of-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1666-change-the-root-of-a-binary-tree) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1740-find-distance-in-a-binary-tree) |
 | [2313-minimum-flips-in-binary-tree-to-get-result](https://github.com/sks-saurav/leetcode-submission/tree/master/2313-minimum-flips-in-binary-tree-to-get-result) |
 | [2689-extract-kth-character-from-the-rope-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/2689-extract-kth-character-from-the-rope-tree) |
 ## Segment Tree
@@ -1206,8 +1211,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/sks-saurav/leetcode-submission/tree/master/1644-lowest-common-ancestor-of-a-binary-tree-ii) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1740-find-distance-in-a-binary-tree) |
 ## Lowest Common Ancestor
 |  |
 | ------- |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/sks-saurav/leetcode-submission/tree/master/1644-lowest-common-ancestor-of-a-binary-tree-ii) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1740-find-distance-in-a-binary-tree) |
 <!---LeetCode Topics End-->
