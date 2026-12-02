@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sks-saurav/leetcode-submission/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1618-maximum-font-to-fit-a-sentence-in-a-screen](https://github.com/sks-saurav/leetcode-submission/tree/master/1618-maximum-font-to-fit-a-sentence-in-a-screen) |
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/sks-saurav/leetcode-submission/tree/master/1639-number-of-ways-to-form-a-target-string-given-a-dictionary) |
+| [1642-furthest-building-you-can-reach](https://github.com/sks-saurav/leetcode-submission/tree/master/1642-furthest-building-you-can-reach) |
 | [1708-largest-subarray-length-k](https://github.com/sks-saurav/leetcode-submission/tree/master/1708-largest-subarray-length-k) |
 | [1834-single-threaded-cpu](https://github.com/sks-saurav/leetcode-submission/tree/master/1834-single-threaded-cpu) |
 | [1858-longest-word-with-all-prefixes](https://github.com/sks-saurav/leetcode-submission/tree/master/1858-longest-word-with-all-prefixes) |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1262-greatest-sum-divisible-by-three](https://github.com/sks-saurav/leetcode-submission/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1405-longest-happy-string](https://github.com/sks-saurav/leetcode-submission/tree/master/1405-longest-happy-string) |
 | [1580-put-boxes-into-the-warehouse-ii](https://github.com/sks-saurav/leetcode-submission/tree/master/1580-put-boxes-into-the-warehouse-ii) |
+| [1642-furthest-building-you-can-reach](https://github.com/sks-saurav/leetcode-submission/tree/master/1642-furthest-building-you-can-reach) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/sks-saurav/leetcode-submission/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1708-largest-subarray-length-k](https://github.com/sks-saurav/leetcode-submission/tree/master/1708-largest-subarray-length-k) |
 | [2263-make-array-non-decreasing-or-non-increasing](https://github.com/sks-saurav/leetcode-submission/tree/master/2263-make-array-non-decreasing-or-non-increasing) |
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1405-longest-happy-string](https://github.com/sks-saurav/leetcode-submission/tree/master/1405-longest-happy-string) |
 | [1514-path-with-maximum-probability](https://github.com/sks-saurav/leetcode-submission/tree/master/1514-path-with-maximum-probability) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sks-saurav/leetcode-submission/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1642-furthest-building-you-can-reach](https://github.com/sks-saurav/leetcode-submission/tree/master/1642-furthest-building-you-can-reach) |
 | [1724-checking-existence-of-edge-length-limited-paths-ii](https://github.com/sks-saurav/leetcode-submission/tree/master/1724-checking-existence-of-edge-length-limited-paths-ii) |
 | [1834-single-threaded-cpu](https://github.com/sks-saurav/leetcode-submission/tree/master/1834-single-threaded-cpu) |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/sks-saurav/leetcode-submission/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
