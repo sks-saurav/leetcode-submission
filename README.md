@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sks-saurav/leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sks-saurav/leetcode-submission/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sks-saurav/leetcode-submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sks-saurav/leetcode-submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sks-saurav/leetcode-submission/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
 |  |
@@ -1258,4 +1259,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/sks-saurav/leetcode-submission/tree/master/1644-lowest-common-ancestor-of-a-binary-tree-ii) |
 | [1740-find-distance-in-a-binary-tree](https://github.com/sks-saurav/leetcode-submission/tree/master/1740-find-distance-in-a-binary-tree) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sks-saurav/leetcode-submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
